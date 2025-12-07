@@ -1,0 +1,15 @@
+{
+    "name": "bookmarklet-dev-framework",
+    "version": "1.0.0",
+    "description": "A framework for building, testing & compiling custom bookmarklet scripts.",
+    "scripts": {
+        "dev": "node build.js dev",
+        "build": "node build.js build"
+    },
+    "dependencies": {
+        "esbuild": "^0.19.11"
+    },
+    "devDependencies": {
+        "ws": "^8.18.3"
+    }
+}

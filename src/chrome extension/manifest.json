@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "Bookmarklet Dev Sync",
+    "version": "1.0",
+    "description": "Syncs local bookmarklet builds to Chrome Bookmarks bar.",
+    "permissions": [
+        "bookmarks"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "icons": {
+        "16": "icon.png",
+        "48": "icon.png",
+        "128": "icon.png"
+    }
+}

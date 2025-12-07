@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Build Outputs
+outputs/*
+!outputs/.gitkeep
+
+# Bookmarklets (User scripts)
+src/bookmarklets/*
+!src/bookmarklets/example.js
+
+# Env
+.env
